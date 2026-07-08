@@ -9,7 +9,7 @@
 
 An AI-powered Retail Analytics platform that combines **sales forecasting**, **anomaly detection**, and **product demand segmentation** to help businesses make data-driven inventory and demand planning decisions.
 
-![Dashboard Screenshot](Charts/dashboard.png)
+![Dashboard Screenshot](charts/Dashboard.png)
 
 ---
 
@@ -190,11 +190,11 @@ and is used by the Forecast Studio dashboard.
 Two independent anomaly detection methods were implemented.
 
 ### Isolation Forest
-![Isolation Forest](Charts/Isolation_Forest_Detection.png)
+![Isolation Forest](charts/Isolation_Forest_Detection.png)
 Detects unusual sales behaviour using unsupervised machine learning.
 
 ### Z-Score Detection
-![Z-Score Detection](Charts/Z-score_Detection.png)
+![Z-Score Detection](charts/Z-score_Detection.png)
 Flags weeks where sales deviate more than two standard deviations from the expected pattern.
 
 The dashboard compares both methods and highlights common anomalies for business investigation.
