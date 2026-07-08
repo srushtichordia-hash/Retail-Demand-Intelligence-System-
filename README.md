@@ -194,7 +194,7 @@ Two independent anomaly detection methods were implemented.
 Detects unusual sales behaviour using unsupervised machine learning.
 
 ### Z-Score Detection
-![Z-Score Detection](charts/Z-score_Detection.png)
+![Z-Score Detection](charts/Z-Score_Detection.png)
 Flags weeks where sales deviate more than two standard deviations from the expected pattern.
 
 The dashboard compares both methods and highlights common anomalies for business investigation.
