@@ -1,0 +1,9 @@
+Metric,Value
+Total Revenue,"$710,220"
+Orders,1587
+Customers,681
+Regions,1
+Categories,3
+Top Category,Technology
+Top Region,West
+Forecast Model,XGBoost

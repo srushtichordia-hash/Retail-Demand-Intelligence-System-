@@ -1,0 +1,1545 @@
+/* ===========================================================
+LUMINA
+Retail Intelligence Platform
+Premium SaaS Theme
+===========================================================*/
+
+/* ---------- Google Fonts ---------- */
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+/* ---------- Variables ---------- */
+
+:root{
+
+--bg:#09090B;
+
+--card:#111827;
+
+--glass:rgba(255,255,255,.06);
+
+--glass2:rgba(255,255,255,.03);
+
+--border:rgba(255,255,255,.08);
+
+--primary:#7C3AED;
+
+--secondary:#38BDF8;
+
+--green:#22C55E;
+
+--orange:#F59E0B;
+
+--red:#EF4444;
+
+--text:#F9FAFB;
+
+--muted:#94A3B8;
+
+}
+
+/* ---------- Main ---------- */
+
+html,
+body,
+[class*="css"]{
+
+font-family:Inter,sans-serif;
+
+background:var(--bg);
+
+color:var(--text);
+
+}
+
+/* remove streamlit header */
+
+header{
+
+visibility:hidden;
+
+}
+
+footer{
+
+visibility:hidden;
+
+}
+
+#MainMenu{
+
+visibility:hidden;
+
+}
+
+/* ---------- App ---------- */
+
+.stApp{
+
+background:
+
+radial-gradient(circle at top left,#312e81 0%,transparent 25%),
+
+radial-gradient(circle at bottom right,#0f172a 0%,transparent 30%),
+
+#09090b;
+
+background-attachment:fixed;
+
+}
+
+/* ---------- Padding ---------- */
+
+.block-container{
+
+padding-top:2rem;
+
+padding-left:3rem;
+
+padding-right:3rem;
+
+padding-bottom:2rem;
+
+}
+
+/* ===========================================================
+SIDEBAR
+===========================================================*/
+
+section[data-testid="stSidebar"]{
+
+background:rgba(15,23,42,.65);
+
+backdrop-filter:blur(20px);
+
+border-right:1px solid var(--border);
+
+width:280px;
+
+}
+
+section[data-testid="stSidebar"] *{
+
+color:white;
+
+}
+
+/* ===========================================================
+LOGO
+===========================================================*/
+
+.logo-box{
+
+padding:30px;
+
+margin-bottom:20px;
+
+border-radius:24px;
+
+background:linear-gradient(
+
+135deg,
+
+rgba(124,58,237,.35),
+
+rgba(56,189,248,.15)
+
+);
+
+border:1px solid rgba(255,255,255,.1);
+
+backdrop-filter:blur(18px);
+
+text-align:center;
+
+}
+
+.logo-box h1{
+
+font-size:42px;
+
+font-family:"Space Grotesk";
+
+font-weight:700;
+
+letter-spacing:3px;
+
+margin-bottom:6px;
+
+color:white;
+
+}
+
+.logo-box p{
+
+color:#cbd5e1;
+
+font-size:15px;
+
+margin:0;
+
+}
+
+/* ===========================================================
+HERO
+===========================================================*/
+
+.hero{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:45px;
+
+border-radius:32px;
+
+background:
+
+linear-gradient(
+
+135deg,
+
+rgba(124,58,237,.22),
+
+rgba(56,189,248,.08)
+
+);
+
+backdrop-filter:blur(24px);
+
+border:1px solid rgba(255,255,255,.08);
+
+margin-bottom:35px;
+
+}
+
+.hero h1{
+
+font-family:"Space Grotesk";
+
+font-size:58px;
+
+margin:0;
+
+letter-spacing:3px;
+
+font-weight:700;
+
+}
+
+.hero p{
+
+margin-top:10px;
+
+font-size:18px;
+
+color:#94a3b8;
+
+}
+
+.hero h3{
+
+font-weight:500;
+
+color:white;
+
+}
+
+/* ===========================================================
+SECTION TITLE
+===========================================================*/
+
+.glass-title{
+
+font-family:"Space Grotesk";
+
+font-size:28px;
+
+font-weight:600;
+
+margin-top:20px;
+
+margin-bottom:20px;
+
+color:white;
+
+}
+/* ===========================================================
+METRIC CARDS
+===========================================================*/
+
+.metric-card{
+
+padding:28px;
+
+border-radius:26px;
+
+background:var(--glass);
+
+backdrop-filter:blur(20px);
+
+border:1px solid var(--border);
+
+transition:.35s ease;
+
+margin-bottom:20px;
+
+}
+
+.metric-card:hover{
+
+transform:translateY(-8px);
+
+box-shadow:0 18px 45px rgba(124,58,237,.18);
+
+border:1px solid rgba(124,58,237,.45);
+
+}
+
+.metric-card h5{
+
+color:var(--muted);
+
+font-size:14px;
+
+font-weight:500;
+
+margin-bottom:10px;
+
+text-transform:uppercase;
+
+letter-spacing:1px;
+
+}
+
+.metric-card h2{
+
+font-size:38px;
+
+font-family:"Space Grotesk";
+
+margin:0;
+
+font-weight:700;
+
+color:white;
+
+}
+
+.metric-card p{
+
+margin-top:12px;
+
+color:#94a3b8;
+
+font-size:14px;
+
+}
+
+/* ===========================================================
+AI CARD
+===========================================================*/
+
+.ai-card{
+
+padding:35px;
+
+background:rgba(17,24,39,.75);
+
+border-radius:28px;
+
+border:1px solid rgba(255,255,255,.08);
+
+backdrop-filter:blur(25px);
+
+transition:.35s;
+
+}
+
+.ai-card:hover{
+
+transform:translateY(-5px);
+
+box-shadow:0 20px 50px rgba(56,189,248,.15);
+
+}
+
+.ai-card h2{
+
+font-family:"Space Grotesk";
+
+margin-bottom:20px;
+
+}
+
+.ai-card h4{
+
+margin-top:20px;
+
+color:#7dd3fc;
+
+}
+
+.ai-card p{
+
+color:#cbd5e1;
+
+line-height:1.8;
+
+}
+
+/* ===========================================================
+FORECAST PANEL
+===========================================================*/
+
+.forecast-panel{
+
+padding:35px;
+
+border-radius:28px;
+
+background:linear-gradient(
+
+135deg,
+
+rgba(124,58,237,.25),
+
+rgba(56,189,248,.10)
+
+);
+
+backdrop-filter:blur(20px);
+
+border:1px solid rgba(255,255,255,.08);
+
+text-align:center;
+
+transition:.3s;
+
+}
+
+.forecast-panel:hover{
+
+transform:scale(1.02);
+
+}
+
+.forecast-panel h1{
+
+font-family:"Space Grotesk";
+
+font-size:52px;
+
+margin:15px 0;
+
+}
+
+.forecast-panel h2{
+
+margin:10px 0;
+
+color:#38bdf8;
+
+}
+
+.forecast-panel p{
+
+color:#cbd5e1;
+
+}
+
+/* ===========================================================
+INSIGHT CARD
+===========================================================*/
+
+.insight-card{
+
+padding:30px;
+
+background:rgba(255,255,255,.04);
+
+border-radius:24px;
+
+border:1px solid rgba(255,255,255,.08);
+
+backdrop-filter:blur(20px);
+
+}
+
+.insight-card h3{
+
+font-family:"Space Grotesk";
+
+margin-bottom:18px;
+
+}
+
+.insight-card ul{
+
+padding-left:18px;
+
+}
+
+.insight-card li{
+
+margin-bottom:14px;
+
+color:#d1d5db;
+
+line-height:1.7;
+
+}
+
+/* ===========================================================
+ABOUT CARD
+===========================================================*/
+
+.about-card{
+
+padding:35px;
+
+background:rgba(255,255,255,.04);
+
+border-radius:28px;
+
+border:1px solid rgba(255,255,255,.08);
+
+backdrop-filter:blur(18px);
+
+transition:.35s;
+
+height:100%;
+
+}
+
+.about-card:hover{
+
+border-color:#7C3AED;
+
+box-shadow:0 12px 35px rgba(124,58,237,.18);
+
+}
+
+.about-card h2{
+
+font-family:"Space Grotesk";
+
+margin-bottom:15px;
+
+}
+
+.about-card p{
+
+color:#cbd5e1;
+
+line-height:1.8;
+
+}
+
+/* ===========================================================
+HERO FOOTER
+===========================================================*/
+
+.hero-footer{
+
+padding:45px;
+
+border-radius:30px;
+
+text-align:center;
+
+background:linear-gradient(
+
+135deg,
+
+rgba(124,58,237,.15),
+
+rgba(56,189,248,.05)
+
+);
+
+border:1px solid rgba(255,255,255,.08);
+
+backdrop-filter:blur(25px);
+
+}
+
+.hero-footer h2{
+
+font-family:"Space Grotesk";
+
+font-size:34px;
+
+margin-bottom:12px;
+
+}
+
+.hero-footer p{
+
+color:#94a3b8;
+
+font-size:16px;
+
+line-height:1.8;
+
+}
+/* ===========================================================
+BUTTONS
+===========================================================*/
+
+.stButton > button{
+
+width:100%;
+
+height:56px;
+
+border-radius:18px;
+
+border:none;
+
+font-weight:600;
+
+font-size:15px;
+
+font-family:"Inter";
+
+background:linear-gradient(
+135deg,
+#7C3AED,
+#5B21B6
+);
+
+color:white;
+
+transition:.35s;
+
+box-shadow:0 8px 25px rgba(124,58,237,.25);
+
+}
+
+.stButton > button:hover{
+
+transform:translateY(-4px);
+
+box-shadow:0 20px 45px rgba(124,58,237,.35);
+
+background:linear-gradient(
+135deg,
+#8B5CF6,
+#7C3AED
+);
+
+}
+
+/* ===========================================================
+DOWNLOAD BUTTON
+===========================================================*/
+
+.stDownloadButton>button{
+
+width:100%;
+
+height:55px;
+
+border-radius:18px;
+
+border:1px solid rgba(255,255,255,.08);
+
+background:rgba(255,255,255,.05);
+
+backdrop-filter:blur(15px);
+
+color:white;
+
+font-weight:600;
+
+transition:.3s;
+
+}
+
+.stDownloadButton>button:hover{
+
+background:#7C3AED;
+
+transform:translateY(-3px);
+
+}
+
+/* ===========================================================
+SELECTBOX
+===========================================================*/
+
+.stSelectbox{
+
+margin-bottom:15px;
+
+}
+
+.stSelectbox label{
+
+font-weight:600;
+
+color:#CBD5E1;
+
+}
+
+.stSelectbox div[data-baseweb="select"]{
+
+background:rgba(255,255,255,.05);
+
+border-radius:15px;
+
+border:1px solid rgba(255,255,255,.08);
+
+}
+
+/* ===========================================================
+DATAFRAME
+===========================================================*/
+
+div[data-testid="stDataFrame"]{
+
+border-radius:22px;
+
+overflow:hidden;
+
+border:1px solid rgba(255,255,255,.08);
+
+background:rgba(255,255,255,.04);
+
+}
+
+/* ===========================================================
+METRIC
+===========================================================*/
+
+div[data-testid="metric-container"]{
+
+background:rgba(255,255,255,.05);
+
+padding:18px;
+
+border-radius:18px;
+
+border:1px solid rgba(255,255,255,.08);
+
+transition:.35s;
+
+}
+
+div[data-testid="metric-container"]:hover{
+
+transform:translateY(-5px);
+
+box-shadow:0 15px 35px rgba(56,189,248,.18);
+
+}
+
+/* ===========================================================
+PLOTLY
+===========================================================*/
+
+.js-plotly-plot{
+
+border-radius:24px;
+
+overflow:hidden;
+
+padding:8px;
+
+background:rgba(255,255,255,.04);
+
+border:1px solid rgba(255,255,255,.08);
+
+backdrop-filter:blur(20px);
+
+}
+
+/* ===========================================================
+PROGRESS BAR
+===========================================================*/
+
+.stProgress{
+
+height:16px;
+
+}
+
+.stProgress > div > div{
+
+background:linear-gradient(
+
+90deg,
+
+#7C3AED,
+
+#38BDF8
+
+);
+
+border-radius:999px;
+
+}
+
+/* ===========================================================
+SUCCESS MESSAGE
+===========================================================*/
+
+div[data-testid="stAlert"]{
+
+border-radius:18px;
+
+border:none;
+
+background:rgba(34,197,94,.12);
+
+}
+
+/* ===========================================================
+SIDEBAR OPTION MENU
+===========================================================*/
+
+.nav-link{
+
+font-size:16px;
+
+padding:14px;
+
+margin:8px;
+
+border-radius:14px;
+
+transition:.35s;
+
+}
+
+.nav-link:hover{
+
+background:rgba(124,58,237,.18);
+
+}
+
+.nav-link-selected{
+
+background:linear-gradient(
+
+135deg,
+
+#7C3AED,
+
+#5B21B6
+
+)!important;
+
+}
+
+/* ===========================================================
+SCROLLBAR
+===========================================================*/
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#09090b;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#7C3AED;
+
+border-radius:999px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+background:#8B5CF6;
+
+}
+/* ===========================================================
+ANIMATIONS
+===========================================================*/
+
+@keyframes fadeUp{
+
+0%{
+
+opacity:0;
+
+transform:translateY(25px);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+@keyframes fadeLeft{
+
+0%{
+
+opacity:0;
+
+transform:translateX(-30px);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:translateX(0);
+
+}
+
+}
+
+@keyframes fadeRight{
+
+0%{
+
+opacity:0;
+
+transform:translateX(30px);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:translateX(0);
+
+}
+
+}
+
+@keyframes float{
+
+0%{
+
+transform:translateY(0px);
+
+}
+
+50%{
+
+transform:translateY(-8px);
+
+}
+
+100%{
+
+transform:translateY(0px);
+
+}
+
+}
+
+.hero{
+
+animation:fadeUp .9s ease;
+
+}
+
+.metric-card{
+
+animation:fadeUp .8s ease;
+
+}
+
+.ai-card{
+
+animation:fadeLeft .8s ease;
+
+}
+
+.forecast-panel{
+
+animation:fadeRight .8s ease;
+
+}
+
+.logo-box{
+
+animation:float 5s ease-in-out infinite;
+
+}
+
+/* ===========================================================
+CARD GLOW
+===========================================================*/
+
+.metric-card::before,
+.ai-card::before,
+.forecast-panel::before,
+.about-card::before{
+
+content:"";
+
+position:absolute;
+
+inset:0;
+
+border-radius:inherit;
+
+padding:1px;
+
+background:linear-gradient(
+
+135deg,
+
+rgba(124,58,237,.45),
+
+rgba(56,189,248,.18),
+
+transparent
+
+);
+
+-webkit-mask:
+
+linear-gradient(#fff 0 0) content-box,
+
+linear-gradient(#fff 0 0);
+
+-webkit-mask-composite:xor;
+
+mask-composite:exclude;
+
+pointer-events:none;
+
+opacity:0;
+
+transition:.35s;
+
+}
+
+.metric-card,
+.ai-card,
+.forecast-panel,
+.about-card{
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.metric-card:hover::before,
+.ai-card:hover::before,
+.forecast-panel:hover::before,
+.about-card:hover::before{
+
+opacity:1;
+
+}
+
+/* ===========================================================
+GLASS SHADOW
+===========================================================*/
+
+.metric-card,
+.ai-card,
+.forecast-panel,
+.about-card,
+.hero{
+
+box-shadow:
+
+0 10px 35px rgba(0,0,0,.35),
+
+0 1px 0 rgba(255,255,255,.04) inset;
+
+}
+
+/* ===========================================================
+TABLE
+===========================================================*/
+
+thead tr{
+
+background:#7C3AED!important;
+
+}
+
+thead th{
+
+color:white!important;
+
+font-weight:600!important;
+
+}
+
+tbody tr{
+
+background:rgba(255,255,255,.02);
+
+transition:.25s;
+
+}
+
+tbody tr:hover{
+
+background:rgba(124,58,237,.12);
+
+}
+
+/* ===========================================================
+PLOTLY HOVER
+===========================================================*/
+
+.js-plotly-plot:hover{
+
+box-shadow:
+
+0 20px 45px rgba(124,58,237,.18);
+
+}
+
+/* ===========================================================
+INPUTS
+===========================================================*/
+
+input{
+
+border-radius:15px!important;
+
+}
+
+textarea{
+
+border-radius:15px!important;
+
+}
+
+/* ===========================================================
+DIVIDER
+===========================================================*/
+
+hr{
+
+border:none;
+
+height:1px;
+
+background:rgba(255,255,255,.08);
+
+margin:20px 0;
+
+}
+
+/* ===========================================================
+CAPTION
+===========================================================*/
+
+.caption{
+
+color:#94A3B8;
+
+font-size:13px;
+
+}
+
+/* ===========================================================
+RESPONSIVE
+===========================================================*/
+
+@media(max-width:1200px){
+
+.hero{
+
+flex-direction:column;
+
+text-align:center;
+
+gap:20px;
+
+}
+
+.block-container{
+
+padding-left:1.2rem;
+
+padding-right:1.2rem;
+
+}
+
+.metric-card h2{
+
+font-size:30px;
+
+}
+
+.hero h1{
+
+font-size:42px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.metric-card{
+
+margin-bottom:15px;
+
+}
+
+.hero{
+
+padding:28px;
+
+}
+
+.hero h1{
+
+font-size:34px;
+
+}
+
+.hero p{
+
+font-size:15px;
+
+}
+
+.glass-title{
+
+font-size:22px;
+
+}
+
+}
+/* ===========================================================
+LUMINA PREMIUM EFFECTS
+===========================================================*/
+
+/* ---------- Gradient Text ---------- */
+
+.logo-box h1,
+.hero h1{
+
+background:linear-gradient(
+90deg,
+#FFFFFF,
+#A78BFA,
+#38BDF8
+);
+
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+
+background-size:200% auto;
+
+animation:gradientMove 8s linear infinite;
+
+}
+
+@keyframes gradientMove{
+
+0%{
+
+background-position:0% center;
+
+}
+
+100%{
+
+background-position:200% center;
+
+}
+
+}
+
+/* ---------- Background Glow ---------- */
+
+.stApp::before{
+
+content:"";
+
+position:fixed;
+
+width:600px;
+
+height:600px;
+
+left:-250px;
+
+top:-250px;
+
+background:radial-gradient(
+
+circle,
+
+rgba(124,58,237,.18),
+
+transparent 70%
+
+);
+
+pointer-events:none;
+
+z-index:-1;
+
+}
+
+.stApp::after{
+
+content:"";
+
+position:fixed;
+
+width:650px;
+
+height:650px;
+
+right:-250px;
+
+bottom:-250px;
+
+background:radial-gradient(
+
+circle,
+
+rgba(56,189,248,.14),
+
+transparent 70%
+
+);
+
+pointer-events:none;
+
+z-index:-1;
+
+}
+
+/* ---------- Floating Blur Orbs ---------- */
+
+.blur1{
+
+position:fixed;
+
+width:180px;
+
+height:180px;
+
+border-radius:50%;
+
+background:#7C3AED;
+
+filter:blur(140px);
+
+opacity:.18;
+
+animation:float 10s infinite ease-in-out;
+
+}
+
+.blur2{
+
+position:fixed;
+
+right:8%;
+
+top:20%;
+
+width:220px;
+
+height:220px;
+
+border-radius:50%;
+
+background:#38BDF8;
+
+filter:blur(150px);
+
+opacity:.14;
+
+animation:float 13s infinite ease-in-out;
+
+}
+
+/* ---------- Glass Hover ---------- */
+
+.metric-card:hover,
+.ai-card:hover,
+.about-card:hover,
+.forecast-panel:hover{
+
+background:rgba(255,255,255,.08);
+
+}
+
+/* ---------- Plotly ---------- */
+
+.js-plotly-plot{
+
+transition:.4s;
+
+}
+
+.js-plotly-plot:hover{
+
+transform:scale(1.01);
+
+}
+
+/* ---------- Tables ---------- */
+
+table{
+
+border-collapse:collapse;
+
+}
+
+tbody td{
+
+padding:14px!important;
+
+}
+
+/* ---------- Sidebar ---------- */
+
+section[data-testid="stSidebar"]{
+
+transition:.4s;
+
+}
+
+/* ---------- Button ---------- */
+
+.stButton>button:active{
+
+transform:scale(.97);
+
+}
+
+/* ---------- Download ---------- */
+
+.stDownloadButton>button:active{
+
+transform:scale(.97);
+
+}
+
+/* ---------- Footer ---------- */
+
+.hero-footer{
+
+margin-top:40px;
+
+margin-bottom:30px;
+
+}
+
+/* ---------- Fade Entire Page ---------- */
+
+.main{
+
+animation:fadeUp .8s ease;
+
+}
+
+/* ---------- Selection ---------- */
+
+::selection{
+
+background:#7C3AED;
+
+color:white;
+
+}
+
+/* ---------- Hyperlinks ---------- */
+
+a{
+
+color:#7C3AED;
+
+text-decoration:none;
+
+transition:.3s;
+
+}
+
+a:hover{
+
+color:#38BDF8;
+
+}
+
+/* ---------- Remove Streamlit Padding ---------- */
+
+.css-18e3th9{
+
+padding-top:0;
+
+}
+
+/* ---------- Nice Number Animation ---------- */
+
+.metric-card h2{
+
+transition:.3s;
+
+}
+
+.metric-card:hover h2{
+
+letter-spacing:1px;
+
+}
+
+/* ---------- Premium Cursor ---------- */
+
+button{
+
+cursor:pointer;
+
+}
+
+/* ============================================
+STREAMLIT METRIC FIX
+============================================ */
+
+div[data-testid="stMetric"] {
+    background: rgba(255,255,255,.05);
+    border: 1px solid rgba(255,255,255,.08);
+    border-radius: 18px;
+    padding: 20px;
+}
+
+div[data-testid="stMetricLabel"] {
+    color: #A5B4FC !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+}
+
+div[data-testid="stMetricValue"] {
+    color: #FFFFFF !important;
+    font-size: 42px !important;
+    font-weight: 700 !important;
+}
+
+div[data-testid="stMetricDelta"] {
+    color: #22C55E !important;
+}
+
+/* ---------- Finish ---------- */
