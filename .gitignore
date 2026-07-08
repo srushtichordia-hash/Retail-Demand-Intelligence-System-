@@ -32,7 +32,7 @@ Thumbs.db
 
 # Generated outputs
 outputs/
-charts/*.png
+
 
 # Python build files
 build/
