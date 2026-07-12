@@ -9,6 +9,8 @@
 
 An AI-powered Retail Analytics platform that combines **sales forecasting**, **anomaly detection**, and **product demand segmentation** to help businesses make data-driven inventory and demand planning decisions.
 
+Live Project Link : https://lumina-retail-intelligence.streamlit.app/
+
 ![Dashboard Screenshot](charts/Dashboard.png)
 
 ---
